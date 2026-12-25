@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "dep",
+  "version": "${version}",
+  "name": "Деп",
+  "description": "Рулетка: выбери приз из всех предметов, поставь предмет из руки, испытай удачу. Команда /dep",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dep.DepMod"],
+    "client": ["dep.DepClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
